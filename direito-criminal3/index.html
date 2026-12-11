@@ -7,9 +7,9 @@
 <meta name="description" content="Faquetti Advocacia — mais de 18 anos de experiência em Direito Criminal em Florianópolis - SC. Atendimento direto com a advogada pelo WhatsApp.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Work+Sans:wght@400;500;600;700&display=swap">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all';this.onload=null;">
-<noscript><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all';this.onload=null;">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
 <style>
   /* Layout inspired by carlosramosadvogado.com.br/lpcriminalvd26's block order (hero w/ lawyer photo, crime-ticker band, areas-of-practice list, lawyer credentials, social proof, closing CTA) reskinned onto the Faquetti dark/gold criminal brand shared with direito-criminal2. The reference LP's "Nossos Casos na Mídia" press-clipping section is intentionally NOT replicated: Faquetti has no media case coverage to show, and the one real high-profile case on file involves a minor victim of a sexual crime, so it is referenced only in one discreet, non-identifying sentence rather than as a press-clipping showcase. WhatsApp-only CTAs, Florianópolis-only claims, real team/OAB data, real Google reviews. */
   :root{
@@ -17,8 +17,8 @@
     --gold:#C9A463; --gold-soft:#E4C98C; --gold-dim:#8C6E3E;
     --whatsapp:#25D366; --whatsapp-deep:#1DA851;
     --red:#B3382C;
-    --font-display:'Fraunces',Georgia,'Times New Roman',serif;
-    --font-body:'Work Sans',-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+    --font-display:'Poppins',-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+    --font-body:'Poppins',-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
     color-scheme:dark;
   }
   *{box-sizing:border-box}
@@ -26,7 +26,7 @@
   html{background:var(--ink)}
   body{background:var(--ink);color:var(--fg);font-family:var(--font-body);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
   img{display:block;max-width:100%}
-  h1,h2,h3{font-family:var(--font-display);font-weight:600;line-height:1.14;margin:0;text-wrap:balance}
+  h1,h2,h3{font-family:var(--font-display);font-weight:700;line-height:1.16;margin:0;text-wrap:balance}
   p{margin:0}
   a{color:inherit}
   .wrap{max-width:1180px;margin-inline:auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
@@ -59,7 +59,7 @@
   @media (max-width:860px){ .hero-grid{grid-template-columns:minmax(0,1fr)} }
   .hero-copy{display:flex;flex-direction:column;gap:20px;min-width:0}
   .hero-copy h1{font-size:clamp(30px,4.6vw,46px);color:var(--fg)}
-  .hero-copy h1 em{font-style:italic;color:var(--gold-soft)}
+  .hero-copy h1 em{font-style:normal;font-weight:800;color:var(--gold-soft)}
   .hero-copy .lede{font-size:16.5px;color:rgba(242,234,224,.78);max-width:54ch}
   .hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:4px}
   .hero-tags{display:flex;flex-wrap:wrap;gap:16px;margin-top:6px}
@@ -69,7 +69,7 @@
   .hero-card{position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:var(--surface);min-width:0}
   .hero-card img{width:100%;height:auto;display:block}
   .hero-quote{padding:18px 20px 20px;display:flex;flex-direction:column;gap:6px;border-top:1px solid var(--line)}
-  .hero-quote p{font-family:var(--font-display);font-style:italic;font-size:15.5px;color:var(--gold-soft);line-height:1.45}
+  .hero-quote p{font-family:var(--font-display);font-style:normal;font-weight:600;font-size:15.5px;color:var(--gold-soft);line-height:1.45}
   .hero-quote span{font-size:12.5px;color:var(--fg-muted);font-weight:600}
 
   /* crime ticker */
@@ -103,7 +103,7 @@
   .cred-copy .about-rule{width:48px;height:2px;background:var(--gold)}
   .cred-copy p{color:rgba(242,234,224,.82);font-size:15.5px}
   .cred-stats{display:flex;flex-wrap:wrap;gap:28px;margin-top:6px}
-  .cred-stat strong{display:block;font-family:var(--font-display);font-size:26px;color:var(--gold-soft)}
+  .cred-stat strong{display:block;font-family:var(--font-display);font-weight:800;font-size:26px;color:var(--gold-soft)}
   .cred-stat span{display:block;font-size:12.5px;color:var(--fg-muted);font-weight:600;letter-spacing:.02em}
   .cred-note{margin-top:4px;padding:16px 18px;border-left:2px solid var(--gold);background:rgba(201,164,99,.06);border-radius:0 8px 8px 0}
   .cred-note p{font-size:14.5px;color:var(--fg-muted);line-height:1.6}
@@ -143,7 +143,7 @@
   .photo-cta{background:linear-gradient(120deg,rgba(14,10,8,.96),rgba(18,13,11,.9)),radial-gradient(900px 500px at 15% 20%,rgba(201,164,99,.14),transparent 60%);text-align:center}
   .photo-cta .wrap{max-width:720px;display:flex;flex-direction:column;align-items:center;gap:18px}
   .photo-cta h2{font-size:clamp(28px,4vw,42px);color:var(--fg)}
-  .photo-cta h2 em{font-style:italic;color:var(--gold-soft)}
+  .photo-cta h2 em{font-style:normal;font-weight:800;color:var(--gold-soft)}
   .photo-cta p{color:var(--fg-muted);font-size:16px;max-width:52ch}
 
   /* contact */
