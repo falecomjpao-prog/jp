@@ -57,20 +57,13 @@
   .hero{position:relative;padding-block:clamp(128px,15vw,160px) clamp(48px,7vw,72px);background:radial-gradient(1200px 600px at 85% -10%,rgba(201,164,99,.12),transparent 60%),var(--ink)}
   .hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,56px);align-items:center}
   @media (max-width:860px){ .hero-grid{grid-template-columns:minmax(0,1fr)} }
-  .hero-copy{display:flex;flex-direction:column;gap:20px;min-width:0}
+  .hero-copy{display:flex;flex-direction:column;gap:28px;min-width:0}
   .hero-copy h1{font-size:clamp(30px,4.6vw,46px);color:var(--fg)}
   .hero-copy h1 em{font-style:normal;font-weight:800;color:var(--gold-soft)}
-  .hero-copy .lede{font-size:16.5px;color:rgba(242,234,224,.78);max-width:54ch}
-  .hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:4px}
-  .hero-tags{display:flex;flex-wrap:wrap;gap:16px;margin-top:6px}
-  .hero-tag{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--fg-muted);font-weight:600}
-  .hero-tag svg{width:15px;height:15px;color:var(--gold);flex:none}
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:14px}
 
   .hero-card{position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:var(--surface);min-width:0}
   .hero-card img{width:100%;height:auto;display:block}
-  .hero-quote{padding:18px 20px 20px;display:flex;flex-direction:column;gap:6px;border-top:1px solid var(--line)}
-  .hero-quote p{font-family:var(--font-display);font-style:normal;font-weight:600;font-size:15.5px;color:var(--gold-soft);line-height:1.45}
-  .hero-quote span{font-size:12.5px;color:var(--fg-muted);font-weight:600}
 
   /* olive kicker banner (section header ribbon, matches the reference LP's full-width bands) */
   .olive-banner{background:linear-gradient(100deg,var(--gold-dim),var(--gold));padding-block:16px}
@@ -239,28 +232,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <section class="hero">
     <div class="wrap hero-grid">
       <div class="hero-copy">
-        <span class="eyebrow">Direito Criminal · Florianópolis</span>
-        <h1>Precisa de uma <em>advogada criminalista</em> agora?</h1>
-        <p class="lede">Mais de 18 anos de experiência em defesa criminal, da delegacia ao tribunal, com atendimento direto e pessoal da advogada responsável pelo WhatsApp.</p>
+        <h1>Precisando de uma <em>Advogada Criminalista</em>?</h1>
         <div class="hero-ctas">
           <a class="btn btn-whatsapp" href="https://tintim.link/whatsapp/1625ad01-9972-4c94-a014-a67596e9fb0c/a0955eeb-9597-4f03-be36-72e80b597834" target="_blank" rel="noopener">
             <svg class="wa-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M20.52 3.449C18.24 1.245 15.24 0 12.045 0 5.463 0 .104 5.36.101 11.943c0 2.105.549 4.16 1.595 5.976L0 24l6.212-1.63a11.908 11.908 0 0 0 5.833 1.5h.005c6.582 0 11.941-5.361 11.943-11.943.001-3.189-1.241-6.19-3.473-8.479zm-8.475 18.334h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.74.981.998-3.648-.235-.374a9.86 9.86 0 0 1-1.511-5.26c0-5.45 4.436-9.886 9.889-9.886a9.825 9.825 0 0 1 6.988 2.896 9.825 9.825 0 0 1 2.896 6.993c-.002 5.45-4.438 9.886-9.889 9.886z"/></svg>
-            Falar com uma advogada agora
+            Fale agora no WhatsApp
           </a>
-          <a class="btn btn-outline" href="#areas">Ver áreas de atuação</a>
-        </div>
-        <div class="hero-tags">
-          <span class="hero-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s7.5-6.3 7.5-12.5a7.5 7.5 0 1 0-15 0C4.5 15.7 12 22 12 22Z"/><circle cx="12" cy="9.5" r="2.6"/></svg>Atendimento em Florianópolis - SC</span>
-          <span class="hero-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l3.1 6.3 7 1-5 4.9 1.2 7-6.3-3.3-6.3 3.3 1.2-7-5-4.9 7-1z"/></svg>18+ anos de experiência</span>
-          <span class="hero-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2 3 7v6c0 5 3.8 8.4 9 9 5.2-.6 9-4 9-9V7Z"/></svg>Equipe 100% feminina</span>
         </div>
       </div>
       <div class="hero-card">
         <img src="images/team-cintia.webp" width="425" height="769" alt="Dra. Cintia Faquetti, advogada criminalista" loading="eager">
-        <div class="hero-quote">
-          <p>"Atendo pessoalmente cada caso, da delegacia ao tribunal."</p>
-          <span>Dra. Cintia Faquetti — OAB/SC 26.418</span>
-        </div>
       </div>
     </div>
   </section>
